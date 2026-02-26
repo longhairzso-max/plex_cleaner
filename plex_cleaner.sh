@@ -1,7 +1,7 @@
 #!/bin/bash
 shopt -s nullglob
 
-# --- Add meg a mappáis elérési útját PL "/home/teneved/filmek" "/home/teneved/sorozatok" többet is megadhatsz ebben a formában ---
+# --- Add meg a mappáis elérési útját pl "/home/teneved/filmek" "/home/teneved/sorozatok" többet is megadhatsz ebben a formában ---
 directories=("")
 
 # --- Itt adhatod meg, hogy mekkora méret alatti mappákat töröljön MB ---
@@ -137,4 +137,5 @@ case "$answer" in
     *)
         echo -e "\n${YELLOW}Művelet megszakítva.${NC}"
         ;;
+
 esac
